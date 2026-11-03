@@ -92,9 +92,6 @@ credits of the components Astrolog includes, such as the Swiss Ephemeris.
 
 ## About the editor of this macOS version
 
-I’m a geeky engineer working in cybersecurity, but I also have a hobby: astrology.
-(Yes, I know, I’m a bit eccentric!)
-
 I’ve always been interested in astrology, but the available software was either
 prohibitively expensive or absurdly cumbersome to use.
 
@@ -103,8 +100,7 @@ Even though I’ve since been able to purchase other professional software, Astr
 
 The thing is, I’ve been using Astrolog for about 26 years (!!!), always on Windows. I now use a Mac,
 and for the last four years I’ve been running Astrolog on macOS via Wine.
-However, Apple has decided to phase out the translation layer (Rosetta) that allows
-Intel-based programs to run on macOS. Apple has announced that, starting with macOS 28,
+However, Apple is ending support to Intel based apps (Rosetta), starting with macOS 28
 Intel-based software will no longer be supported.
 
 This forced me to look for alternatives. I checked out other programs for macOS, but none of them suited me
@@ -116,7 +112,7 @@ As of now, the complete Astrolog engine runs natively on macOS; what I’ve adde
 for the features I use most (transits, progressions and macros), an in-window command line, and an
 installer that makes it easy to set up.
 If the community feels that other macOS-compatible shortcuts should be added to this version
-(and provided Walter gives his approval), I’d be happy to look into it.
+I’d be happy to look into it.
 
 The macOS changes in this fork were made in October 2026 by
 [Juancx3](https://github.com/Juancx3) and are distributed under the same
